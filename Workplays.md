@@ -1,0 +1,3 @@
+[Workplays](https://workplays.ph/) is a co-working space very near the Ninoy Aquino International Airport (NAIA) that brings to life both the fun and the focus of working. Our co-working space is designed intricately for a soothing environment that is sure to perpetually take the stress off your mind.
+
+Location. Ambiance. Community. Those are three extremely important things that make Workplays different. BF Paranaque is accessible from Las Pinas, Muntinlupa, Makati, Alabang, Laguna, and Cavite. It is a bustling community full of start-up companies and freelancers that can make things happen.
